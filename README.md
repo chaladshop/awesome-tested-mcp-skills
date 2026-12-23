@@ -2,6 +2,8 @@
 
 # Awesome Tested MCP Servers & Agent Skills
 
+![mcp-doctor live benchmark probe demo](https://www.chaladshop.store/demos/media/demo-mcp-doctor.gif)
+
 **Stop installing MCP servers and Agent Skills blind from social threads.**
 
 Every repository below was shallow-cloned and audited with open-source [`mcp-doctor`](https://github.com/chaladshop/mcp-doctor) and [`skill-lint`](https://github.com/chaladshop/skill-lint) against a public, reproducible rubric — showing exact scores, `SKILL.md` lint results, CI/Docker/manifest checks, and missing files.
