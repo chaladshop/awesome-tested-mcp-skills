@@ -1,5 +1,15 @@
 <div align="center">
 
+
+## 30-Second Live Demo
+
+[![awesome-tested-mcp-skills 30s Demo](https://www.chaladshop.store/demos/media/demo-tested-proof.gif)](https://www.chaladshop.store/demos/media/demo-tested-proof.mp4)
+
+- **Watch HD MP4 (1280x720):** https://www.chaladshop.store/demos/media/demo-tested-proof.mp4
+- **Live Endpoint / Catalog:** https://www.chaladshop.store/tested/
+- **Optional Pro Pack ($39 Bundle, use `LAUNCH20` for 20% off):** https://buy.stripe.com/4gM7sK0QJ4XKbiG2q4cjS02
+- **US Sales & Technical Concierge (SMS/Call):** `+1 (915) 335-7114` (Text `DEMO` or `LAUNCH20`)
+
 # Awesome Tested MCP Servers & Agent Skills
 
 ![mcp-doctor live benchmark probe demo](https://www.chaladshop.store/demos/media/demo-mcp-doctor.gif)
